@@ -1,6 +1,6 @@
 {
-  "nome": "Pubblica",
-  "versione": "1.1",
+  "nome": "LolloGpx",
+  "versione": "1.2",
   "tipo": "html",
   "avvio": "avvia_app.py",
   "pagina": "index.html",
@@ -8,15 +8,21 @@
   "unFile": true,
   "icona": "icona.png",
   "dati": [
-    "progetto/docs/java-apk-spec.md",
+    "progetto/.nojekyll",
+    "progetto/DATI.md",
+    "progetto/GEOMAGNETISM-LICENSE.txt",
+    "progetto/geomagnetism.js",
     "progetto/icone/icona-192.png",
     "progetto/icone/icona-512.png",
     "progetto/icone/icona-maskable-512.png",
     "progetto/index.html",
     "progetto/manifest.webmanifest",
+    "progetto/pwa.js",
+    "progetto/sentieri-vda-2026-11-17.json",
     "progetto/sw.js",
     "progetto/versione.js",
-    "progetto/versione.json"
+    "progetto/versione.json",
+    "progetto/zone.js"
   ],
   "cartellaDati": "app",
   "nascosti": [
