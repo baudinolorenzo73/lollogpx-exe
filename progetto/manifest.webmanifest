@@ -1,15 +1,20 @@
 {
   "id": "./",
-  "name": "LolloGpx",
-  "short_name": "LolloGpx",
-  "description": "Libreria GPX: catasto sentieri CAI, rete RPE Piemonte, difficoltà T/E/EE/EEA, mappe offline by Lollo ®2026",
+  "name": "Pubblica — GitHub dal browser",
+  "short_name": "Pubblica",
+  "description": "Pubblica i tuoi progetti su GitHub dal telefono, senza Termux. by Lollo ®2026",
   "lang": "it",
   "dir": "ltr",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#eef1f7",
-  "theme_color": "#2e2e2e",
+  "background_color": "#07070f",
+  "theme_color": "#0b0b1a",
+  "categories": [
+    "developer",
+    "productivity",
+    "utilities"
+  ],
   "icons": [
     {
       "src": "icone/icona-192.png",
@@ -29,5 +34,33 @@
       "type": "image/png",
       "purpose": "maskable"
     }
-  ]
+  ],
+  "share_target": {
+    "action": "./condividi",
+    "method": "POST",
+    "enctype": "multipart/form-data",
+    "params": {
+      "title": "title",
+      "text": "text",
+      "files": [
+        {
+          "name": "file",
+          "accept": [
+            ".zip",
+            "application/zip",
+            "application/x-zip-compressed",
+            ".py",
+            ".pyw",
+            "text/x-python",
+            "text/x-script.python",
+            ".html",
+            ".htm",
+            "text/html",
+            "text/plain",
+            "application/octet-stream"
+          ]
+        }
+      ]
+    }
+  }
 }
