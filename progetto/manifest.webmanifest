@@ -1,15 +1,15 @@
 {
   "id": "./",
-  "name": "LolloGpx",
-  "short_name": "LolloGpx",
-  "description": "Libreria GPX: catasto sentieri CAI, rete RPE Piemonte, difficoltà T/E/EE/EEA, mappe offline by Lollo ®2026",
+  "name": "Lista della Spesa",
+  "short_name": "Lista Spesa",
+  "description": "Lista della spesa con catalogo, quantità e storico acquisti by Lollo ®2026",
   "lang": "it",
   "dir": "ltr",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
   "background_color": "#eef1f7",
-  "theme_color": "#2e2e2e",
+  "theme_color": "#059669",
   "icons": [
     {
       "src": "icone/icona-192.png",

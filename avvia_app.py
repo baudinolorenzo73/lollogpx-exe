@@ -4,8 +4,8 @@ così fetch, moduli JavaScript e salvataggi (localStorage) funzionano come onlin
 Generato da Pubblica · by Lollo ®2026"""
 import functools, http.server, os, socket, socketserver, sys, threading, time, webbrowser, zlib
 
-TITOLO = "LolloGpx"
-APP_ID = "LolloGpx"                 # nome fisso dell'app: da qui dipendono porta e cartella dei dati
+TITOLO = "Lista della Spesa - Gestione & Stampa"
+APP_ID = "Lista-della-Spesa-Gestione-Stampa"                 # nome fisso dell'app: da qui dipendono porta e cartella dei dati
 PAGINA = "index.html"
 LARGHEZZA, ALTEZZA = 1200, 800
 SCHERMO_INTERO = False
